@@ -1,0 +1,30 @@
+{
+  "collect_tiktok": true,
+  "collect_twitter": true,
+  "rapidapi_key": "YOUR_RAPIDAPI_KEY_HERE",
+  "twitter_bearer_token": "YOUR_TWITTER_BEARER_TOKEN_HERE",
+  "tiktok_filters": {
+    "min_views": 500000,
+    "exclude_verified": true,
+    "max_account_posts": 1
+  },
+  "twitter_filters": {
+    "min_retweets": 1000,
+    "max_followers": 1000
+  },
+  "search_queries": {
+    "tiktok": [
+      "viral",
+      "trending",
+      "fyp",
+      "料理",
+      "レシピ",
+      "ダンス",
+      "歌",
+      "コメディ"
+    ]
+  },
+  "google_sheets": {
+    "spreadsheet_id": "YOUR_SPREADSHEET_ID_HERE"
+  }
+}
